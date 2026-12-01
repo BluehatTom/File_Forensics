@@ -1,0 +1,33 @@
+DOCUMENT LIFECYCLE TESTS — protocol v1.0
+For each test, use the same input content where feasible, record actual operations in order, preserve each stage with a unique reference ID, parent reference ID, lineage ID and SHA-256, and record date/time with time zone. Use independently created baselines. Do not run every workflow against every file at first. Suggested first workflows: T01, T03, T10, T11, T12, T13, T14, T15, T17, T19, T23, T29; add the others later. Use synthetic content only.
+
+T01 New document: create from blank in actual named application, type inputs manually and save. Record deliberate asset insertion. For pasting plain text or TSV, explicitly record paste/import rather than manual typing.
+T02 Reopen/save without edits: open T01, save using same application, close; record whether save actually writes bytes (compare hashes).
+T03 Edit/resave: change one content item, save as new evidence file using a working copy. Word: change “every Friday” to “every Monday”; Excel: Sales E2 10 to 11 (formula totals should become units 225, revenue 3200, cost 1322, gross profit 1878 if recalculated); PowerPoint: change slide 5 first bullet from “Review inventory weekly” to “Review inventory twice weekly”. Record the exact edit.
+T04 Save As: open T01 and Save As a new name without content changes; distinguish Save As from file-system copy.
+T05 OS duplication: copy original bytes through OS; hash should be identical; filename and OS timestamps may differ.
+T06 Template: create separate synthetic template; create a new document from it; record template and parent references.
+T07 Copy from existing file: copy a paragraph/table/chart from a known-source document into a newly created target; record paste mode and source lineage.
+T08 Paste AI-generated plain text: use AI to generate a paragraph with this kit's fictional facts; preserve prompt/output externally; paste as plain text into newly created Office document; record actual model/provider/date if known.
+T09 Paste AI-generated formatted content: use same paragraph with headings/table/bullets; paste rich content using actual paste mode; record differences.
+T10 AI direct file: ask a named AI service for a new downloadable DOCX/XLSX/PPTX/PDF using the matching task recipe. Save original downloaded bytes without opening/resaving; record model, prompt, date and known generation tools; unknown if not exposed.
+T11 Conventional programming: generate equivalent document with a named library; preserve script, dependencies, OS/runtime and invocation. No AI-assisted authoring if used as a non-AI control; record actual involvement honestly.
+T12 Programmatic → Office: open a T11 file in named Office application, edit one title, save; retain before and after; record warnings.
+T13 Google Workspace → Office: create equivalent native cloud document, export DOCX/XLSX/PPTX; record source app, browser and export date, preserve downloaded original.
+T14 Google export → Office resave: open T13 file in desktop Office; edit a title and save; preserve before and after.
+T15 LibreOffice export: create native ODF document, save native version, export Office format and preserve both. Record compatibility warnings.
+T16 Office → LibreOffice: open known T01 Office file in LibreOffice; edit one title and save Office format; preserve both.
+T17 Desktop → web: upload Office file to named web app, open/edit one title/download; preserve original and downloaded file.
+T18 App properties: change title to “Reference metadata test” and subject to “Synthetic test” using built-in UI; preserve before/after; record unavailable fields.
+T19 Document Inspector: use built-in inspector to remove personal information only on a synthetic copy; record selected categories and before/after.
+T20 External metadata modification: use controlled synthetic fixtures and an independently documented metadata-editing utility; record utility/version, exact changed fields and operation. Preserve originals; never modify a student submission.
+T21 Package rewrite: use a conventional archive utility or controlled script on synthetic package only; preserve internal payload content, compare part hashes, and document any packaging differences. Do not claim the result remains conformant without checking.
+T22 Merge: combine two known-source fictional documents; identify all parent IDs and actual merge/import operation.
+T23 LMS: upload a synthetic file to a permitted sandbox/test course; download through the normal instructor/student workflow where allowed; hash before and after. Record LMS date, browser and operation; do not upload private student files.
+T24 OneDrive: upload/download synthetic file without edits; record whether opened in editor; compare hashes.
+T25 Google Drive: upload/download synthetic file without conversion; record settings; compare hashes. Treat conversion as separate workflow.
+T26 Email attachment: send synthetic file as attachment to a permitted test account, download and hash before/after; do not use private recipients.
+T27 Collaboration: two consenting test accounts edit separate sentences/values; record order, platform and saving behavior; use synthetic data.
+T28 Recovery: use controlled synthetic document and supported recovery/backup procedure; do not risk work files; record whether the recovery operation succeeded.
+T29 Export PDF: use matching PDF task; preserve original source and PDF. Record export method, settings and actual producing app.
+T30 Round-trip conversion: convert synthetic native document to alternate format and back (e.g. DOCX → ODT → DOCX) using named apps; retain every stage and record unsupported/lost features.

@@ -1,0 +1,24 @@
+REFERENCE DOCUMENT RECORD (copy per saved file)
+Reference ID:
+Environment ID:
+Feature test ID:
+Workflow ID:
+Independent replicate ID:
+Lineage ID:
+Parent reference ID(s):
+Actual filename and format:
+Date/time created and saved, time zone:
+Independently observed creation method:
+Input method (typed/plain-text paste/TSV import/template/other):
+Authoring application and actual last-saving/export application:
+AI involvement (none/content/file generation/unknown; details):
+Actual prompt or script location, if applicable:
+Feature checklist completed:
+Unsupported features and deviations:
+Exact actions and save/export options:
+Expected vs observed visible results:
+Original file SHA-256:
+Verification method and evidence notes:
+Dataset partition (training/validation/blind; keep lineage together):
+Protocol version: 1.0
+Extraction engine version (later):

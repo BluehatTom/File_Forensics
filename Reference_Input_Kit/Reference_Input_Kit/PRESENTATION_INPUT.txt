@@ -1,0 +1,41 @@
+CEDAR JUNCTION WORKSHOP — PRESENTATION INPUT
+Use the five-slide outline as the content baseline. Use native slides and editable elements, not screenshots. All content is fictional.
+
+Slide 1 — Cedar Junction Workshop
+Subtitle: January–April 2025 Operations Review
+Presenter: Alex Example | Fictional reference presentation
+Notes: Introduce the workshop, the reporting period, and the purpose of the review.
+Slide 2 — Our products
+• Desk stands: practical supports for small workspaces
+• Parts trays: organized storage for small components
+• Cable clips: simple cable management
+Notes: Explain that the three products have different prices and sales volumes.
+Slide 3 — Sales performance
+• Total units sold: 224
+• Revenue: $3,176
+• Gross profit: $1,864
+• Highest-revenue month: April ($928)
+Notes: Gross profit excludes operating expenses. Refer to the monthly data when presenting this slide.
+Slide 4 — Quality process
+• Inspect dimensions
+• Check surface finish
+• Record the result
+• Package approved parts
+Notes: Show the four steps in order. Failed parts are reviewed before packaging.
+Slide 5 — Next steps
+• Review inventory weekly
+• Compare regional demand
+• Prototype a modular organizer
+• Record feedback and revise the design
+Notes: Summarize the priorities and invite questions.
+
+P01 Blank: new presentation saved immediately.
+P02 Basic slides: enter the five slides using Title Slide and Title and Content layouts; each bullet should be a native list paragraph. No extra media.
+P03 Themes/layouts: apply native theme and vary title/content, two-content, section header and blank layouts; customize accent colors #204060 and #4477AA if available. Use Arial or record substitute. Record aspect ratio (16:9 requested), theme and layout changes.
+P04 Images: add slide 6 “Reference images”; insert grid PNG, geometric product JPEG, and vector icon SVG from assets; use alt text “Numbered calibration grid”, “Colored product shapes” and “Quality check icon”; crop JPEG to square using app crop tool, keep SVG vector if supported. Record fallbacks and original asset types.
+P05 Shapes: on slide 4 create four editable rectangles with labels Inspect, Check, Record, Package; connect with arrow connectors; group the four shapes if supported. Use a separate text box “Quality workflow”.
+P06 Tables/charts: create two additional slides. Slide 6 “Product performance”: native table, columns Product, Units, Revenue, Gross profit; Desk Stand/52/1248/728; Parts Tray/69/1104/621; Cable Clip/103/824/515. Slide 7 “Monthly revenue”: native editable column chart with categories Jan, Feb, Mar, Apr and values 640, 776, 832, 928. Add value labels. Where the application creates embedded chart data, use its native chart data editor. Do not substitute a chart image silently.
+P07 Slide master: edit master (or equivalent) adding footer “CJW | Reference”; add a custom layout with title and two content areas; apply to one slide. Record if unavailable.
+P08 Animation: native Fade transition on all slides; Appear animation on slide 2 bullets by paragraph on click; animate process shapes in order on slide 4 if supported. Record exact effects/timing and unsupported functionality.
+P09 Multimedia: add slide 6 “Multimedia test”; embed assets/reference-tone.wav and assets/reference-motion.mp4 if supported, otherwise record linked/unsupported behavior. Add hyperlink to https://example.org/ with text “Example test resource”; enter speaker notes for all slides from outline. Record embed vs link.
+P10 Advanced: add custom layout, native diagram (three steps Plan → Build → Review), and slide 7 with title “Reference resources”; add alt text to media, meaningful link text, slide titles, and reading-order changes where available. Record accessibility checker result and features not supported. Do not assume that accessibility checker absence means an inaccessible file.

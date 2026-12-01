@@ -1,0 +1,35 @@
+EXPECTED RESULTS — independently calculated from the neutral input values.
+Do not paste these values into formula tests.
+Row	Revenue	Cost	Gross Profit	Margin
+2	240	100	140	58.3333%
+3	240	105	135	56.2500%
+4	160	60	100	62.5000%
+5	288	120	168	58.3333%
+6	288	126	162	56.2500%
+7	200	75	125	62.5000%
+8	336	140	196	58.3333%
+9	256	112	144	56.2500%
+10	240	90	150	62.5000%
+11	384	160	224	58.3333%
+12	320	140	180	56.2500%
+13	224	84	140	62.5000%
+
+Total units: 224
+Total revenue: 3176
+Total cost: 1312
+Total gross profit: 1864
+Overall margin: 58.690176%
+Average transaction revenue: 264.666667
+Minimum transaction revenue: 160
+Maximum transaction revenue: 384
+Number of transactions: 12
+Jan revenue: 640
+East transactions: 3
+Desk Stand revenue: 1248
+Price lookup: 24
+Above target (J2 >= 150): Below
+Scenario revenue (H2 * 1.10): 264
+Optional XLOOKUP price: 24
+Unit share: Desk Stand 52/224 = 23.2143%; Parts Tray 69/224 = 30.8036%; Cable Clip 103/224 = 45.9821%.
+Pivot grand total: 3176; product and region totals are in the expected TSVs.
+Combined gross margin is total gross profit / total revenue, not the unweighted average of row margins.

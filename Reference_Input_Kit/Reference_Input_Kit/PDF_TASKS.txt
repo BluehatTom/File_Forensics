@@ -1,0 +1,17 @@
+CEDAR JUNCTION WORKSHOP — PDF EXPERIMENTS
+Use the actual production application or PDF engine under test. Record original authoring environment AND PDF producer/export method. Save separate export files; preserve source reference hashes and exact export settings. Do not use a programmatically generated PDF as a control for a native export. The following are content/procedure recipes, not prebuilt PDFs. Some engines do not support all options; record unsupported features.
+
+PDF01 Basic text: single page, title “Cedar Junction Workshop”, then “This fictional reference document records sales activity from January through April 2025. The workshop sold 224 units and generated $3,176 in revenue.” Export or print at Letter size. Record settings.
+PDF02 Formatted text: use W03 text and formatting; include ©, Ω, ± and é on a separate line. Inspect font substitution/embedding options; do not assume fonts are embedded.
+PDF03 Graphics: use W05 native product table and insert PNG/JPEG/SVG where supported; include P05 native vector shapes. Record whether output is rasterized, vector or mixed.
+PDF04 Multipage: use W06/W07 content, with page breaks, headers, automatic page numbers, portrait and landscape pages if supported.
+PDF05 Interactive: use W08 links/bookmarks and W11 test form fields; enable PDF bookmarks/forms export when supported. Verify actual interactive fields after export. Distinguish native PDF form from visually similar flattened form.
+PDF06 Scanned: print PDF01 on paper then scan as image-only PDF; record scanner model, resolution (suggest 300 dpi), color setting and application. If using a rasterized surrogate instead, label it as synthetic rasterized PDF rather than true scan.
+PDF07 OCR: use PDF06 as parent; run OCR with the actual named software; record language and settings; verify selectable text without assuming accuracy.
+PDF08 Edited: start PDF01 parent; add annotation “Reference review complete”; change Title property to “Cedar Junction Workshop — reviewed”; save in the PDF editor. Record normal save vs Save As; retain both versions. Do not assume incremental updates were used; inspect later.
+PDF09 Signed: use PDF01 and a synthetic test certificate; sign in a supported application and record signing software, certificate type, timestamp settings. Preserve unsigned and signed copies. Signature presence alone does not validate authenticity.
+PDF10 Protected: use PDF01; encrypt using test-only password CJW-test-2025; record password handling and encryption settings. Store only synthetic content; do not use actual account passwords. Do not include passwords or protected data in public databases.
+PDF11 Archival: export PDF01 as PDF/A using available standard (e.g. PDF/A-2b); record declared conformance and whether independently validated. Do not imply metadata alone proves compliance.
+PDF12 Accessible: export W04/W05/W08 content as tagged PDF with headings, native table, alt text and hyperlinks. Enable accessibility/tagging export where available; record checker and results. Do not claim PDF/UA compliance without appropriate validation.
+
+Compare Save As/Export PDF vs OS print-to-PDF vs browser print-to-PDF as separate workflows. Native document features may be flattened in print output. Use actual producer names and known versions rather than metadata assumptions.

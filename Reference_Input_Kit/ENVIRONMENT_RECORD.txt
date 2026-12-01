@@ -1,0 +1,16 @@
+PRODUCTION ENVIRONMENT RECORD (copy once per software/build)
+Environment ID: ENV-___
+Application and edition:
+Exact version/build (observed independently):
+Release/update channel:
+OS name, version, build, architecture:
+Platform (desktop/web/mobile):
+Browser and version (web apps):
+Cloud service build (unknown if unavailable):
+Runtime/programming library versions:
+AI provider/model/tool configuration, if relevant:
+Locale, language, date and decimal conventions:
+Default file format/compatibility settings:
+Date/time of observation and time zone:
+About-screen evidence location (optional):
+Other notes:

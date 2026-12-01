@@ -1,0 +1,61 @@
+CEDAR JUNCTION WORKSHOP — WORD PROCESSING INPUTS
+All information is fictional. Keep the paragraph wording and punctuation constant. Use actual application features (e.g. insert a table rather than typing pipe characters). The labels below are instructions, not content to include.
+
+MASTER TEXT (W02, W03, W04, W06–W08, W12)
+Title: Cedar Junction Workshop
+Subtitle: January–April 2025 Operations Review
+Heading 1: Business overview
+Cedar Junction Workshop produces practical desk stands, parts trays, and cable clips for small workspaces. Our fictional team focuses on simple designs, consistent quality, and reliable delivery. The workshop sells its products in four regions: East, West, North, and South.
+Heading 1: Sales performance
+Between January and April 2025, the workshop sold 224 units and generated $3,176 in revenue. Gross profit was $1,864 before operating expenses. April was the strongest month by revenue, with sales totaling $928.
+Heading 2: Product performance
+Desk stands generated $1,248 in revenue, parts trays generated $1,104, and cable clips generated $824. Cable clips had the highest unit sales, with 103 units sold. The product mix demonstrates why both revenue and volume should be considered when reviewing performance.
+Heading 1: Operational priorities
+The team will review inventory every Friday, check product dimensions against the approved specifications, and record defects before packaging. A consistent inspection process will help identify problems early and reduce avoidable rework.
+Heading 1: Next steps
+For the next reporting period, the team plans to evaluate reorder levels, compare regional demand, and test a new organizer design. The goal is to improve customer service while maintaining predictable costs and clear documentation.
+
+W01 Blank: create a new blank document; save without adding content.
+W02 Plain text: type the title, subtitle, five headings and five paragraphs above using default text formatting, without special styling (heading labels omitted).
+W03 Formatted text: title Arial 24 pt bold; subtitle 12 pt italic; body Arial 11 pt, 1.15 spacing; headings 14 pt bold; bold the phrase “224 units”; italicize “gross profit”; underline “April”; color the first occurrence of “reliable delivery” dark blue (#204060); center title, left-align body; right-align subtitle. If Arial is absent, note substitute.
+
+W04 Styles: apply native Title, Subtitle, Heading 1, Heading 2 and Normal/body styles; make custom paragraph style “CJW Callout” (12 pt bold, dark blue, 6 pt space after); apply it to “The goal is to improve customer service while maintaining predictable costs and clear documentation.” as a separate paragraph.
+
+W05 Tables/images: use title “Product performance”; create a native 4-column table with a header row and three data rows; add a merged final row “Reporting period: January–April 2025”. Insert assets/reference-grid.png and assets/reference-photo.jpg at 2.5 inches wide each, preserve aspect ratio, and add alt text where supported: “Calibration grid with numbered cells” and “Colored geometric product shapes.” 
+Table (Product | Units | Revenue | Gross profit):
+Desk Stand | 52 | $1,248 | $728
+Parts Tray | 69 | $1,104 | $621
+Cable Clip | 103 | $824 | $515
+
+
+W06 Page layout: use master text; letter paper, 1-inch margins; page 1 portrait, page 2 landscape with product table, page 3 portrait with two columns. Insert real page/section breaks. Repeat text only as needed to fill sections and record repetitions.
+
+W07 Header/footer: master text with page break before Operational priorities; header “Cedar Junction Workshop | Operations Review”; footer “Reference copy” and automatic page number (and total pages where supported).
+
+W08 Academic paper: use master text. Insert footnote after “before operating expenses”: “Gross profit is revenue minus direct product costs; operating expenses are excluded.” Add hyperlink to https://example.org/ with display text “Example resource (test link)”. Create two fictional bibliographic sources using native citation manager if supported: Cedar Junction Workshop (2025), Quarterly Operations Ledger, internal fictional report; Lane, A. (2025), Practical Inventory Review, fictional publisher Cedar Junction Press. Insert an in-text citation and bibliography. If native citations are unsupported, record that and distinguish manual citation formatting.
+
+
+W09 Newsletter: use the newsletter text below; letter portrait, 0.75-inch margins, 2 columns below full-width title if possible, two embedded images (PNG and JPEG), 1 native table, 1 text box and 1 rectangle shape. Use actual layout controls. Keep reading order logical and add alt text. Save native format then export separately only if part of the experiment.
+
+
+
+W10 Review: save master text as parent. Enable Track Changes (or equivalent), change “every Friday” to “every Monday”; delete “clear”; add “next” before “reporting period”; make “predictable costs” bold. Add comment anchored to “reorder levels”: “Confirm the proposed threshold before the next review.” Preserve a version with pending changes and a separate version after accepting changes.
+
+W11 Form/template: create a new template with title “Workshop inspection form”; fields Inspector, Inspection date, Product (Desk Stand/Parts Tray/Cable Clip), Quantity checked, Pass/Fail and Notes. Insert actual content controls/form fields where supported; save template, then create a separate document from it. Fictional values: Alex Example; 2025-04-30; Desk Stand; 10; Pass; “All dimensions within test tolerance.” Record the template lineage. Do not use real identity information.
+
+W12 Advanced: master text with generated table of contents from headings; numbered list “Review orders; Check inventory; Inspect products”; bulleted list “Desk stands; Parts trays; Cable clips”; bookmark “ProductPerformance” at product heading, internal hyperlink to that bookmark, native equation Gross profit = Revenue − Cost, symbols ©, Ω, ±, and é. Note unsupported features.
+
+NEWSLETTER TEXT (W09)
+Title: Cedar Junction Workshop Newsletter
+Subtitle: May 2025 | Fictional reference edition
+Article 1 heading: A productive start to the year
+January through April brought steady demand for our small workspace products. The workshop sold 224 units and earned $3,176 in revenue. Desk stands led revenue, while cable clips led unit sales. We appreciate the opportunity to review these results and plan improvements for the next reporting period.
+Article 2 heading: Quality in every shipment
+Before products are packed, the team checks dimensions and surface finish against a reference grid. Each batch is recorded in an inspection log. If a part fails inspection, it is set aside for review rather than shipped. Clear records make recurring defects easier to identify.
+Article 3 heading: Looking ahead
+The next project is a modular organizer for small tools and supplies. The team will develop a prototype, invite feedback, and make changes before beginning production. The aim is a practical design that is easy to use and simple to manufacture.
+Text box: April highlight: $928 in revenue and 64 units sold.
+Table: use the W05 product table without the merged row if space is limited; document this choice.
+Shape text: QUALITY CHECKED
+Footer: Cedar Junction Workshop | Fictional reference material | May 2025
+Contact block: 100 Example Lane, Sample City, ZZ 00000 (fictional); contact@example.org (test address).
