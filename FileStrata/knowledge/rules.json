@@ -1,0 +1,132 @@
+[
+  {
+    "id": "XML-001",
+    "name": "Raw XML serialization",
+    "formats": [
+      "XLSX",
+      "PPTX",
+      "DOCX"
+    ],
+    "component": "Office XML",
+    "classification": "Direct observation",
+    "detectionMethod": "Inspect original declaration, line endings and namespace declarations without reserializing.",
+    "expectedMicrosoftBehavior": "No universal serializer baseline established; compare a controlled equivalent document.",
+    "alternativeBehavior": "Serialization choices can be shared by unrelated applications. Single quotes do not identify Python or AI.",
+    "technicalExplanation": "Serialization choices can be shared by unrelated applications. Single quotes do not identify Python or AI.",
+    "possibleProducingSoftware": [],
+    "evidenceStrength": "Observation, not an attribution score",
+    "alternativeExplanations": [
+      "Manual formatting",
+      "Templates",
+      "Conversion or later saves",
+      "Different application versions"
+    ],
+    "falsePositiveConsiderations": "Serialization choices can be shared by unrelated applications. Single quotes do not identify Python or AI.",
+    "applicabilityConditions": "Well-formed, unencrypted OOXML; component-specific inventory only.",
+    "supportingSources": [
+      "https://lxml.de/tutorial.html"
+    ],
+    "validationStatus": "Documentation reviewed; synthetic regression validation required",
+    "lastVerified": "2026-12-02",
+    "ruleVersion": "1.0.0",
+    "correlationGroup": "serialization"
+  },
+  {
+    "id": "XLSX-001",
+    "name": "Formula cache inventory",
+    "formats": [
+      "XLSX",
+      "PPTX",
+      "DOCX"
+    ],
+    "component": "Worksheet cells",
+    "classification": "Direct observation",
+    "detectionMethod": "Count formula cells and absent, empty or zero v elements.",
+    "expectedMicrosoftBehavior": "No universal serializer baseline established; compare a controlled equivalent document.",
+    "alternativeBehavior": "Cached values are not recomputed; missing caches do not demonstrate wrongdoing.",
+    "technicalExplanation": "Cached values are not recomputed; missing caches do not demonstrate wrongdoing.",
+    "possibleProducingSoftware": [],
+    "evidenceStrength": "Observation, not an attribution score",
+    "alternativeExplanations": [
+      "Manual formatting",
+      "Templates",
+      "Conversion or later saves",
+      "Different application versions"
+    ],
+    "falsePositiveConsiderations": "Cached values are not recomputed; missing caches do not demonstrate wrongdoing.",
+    "applicabilityConditions": "Well-formed, unencrypted OOXML; component-specific inventory only.",
+    "supportingSources": [
+      "https://learn.microsoft.com/en-us/office/open-xml/spreadsheet/working-with-formulas"
+    ],
+    "validationStatus": "Documentation reviewed; synthetic regression validation required",
+    "lastVerified": "2026-12-02",
+    "ruleVersion": "1.0.0",
+    "correlationGroup": "spreadsheet-construction"
+  },
+  {
+    "id": "XLSX-002",
+    "name": "Zero formula caches",
+    "formats": [
+      "XLSX",
+      "PPTX",
+      "DOCX"
+    ],
+    "component": "Worksheet cells",
+    "classification": "Documented association",
+    "detectionMethod": "Report zero cached results when formula elements are present.",
+    "expectedMicrosoftBehavior": "No universal serializer baseline established; compare a controlled equivalent document.",
+    "alternativeBehavior": "XlsxWriter documents default zero caches, but zero can also be a correct result or come from another writer.",
+    "technicalExplanation": "XlsxWriter documents default zero caches, but zero can also be a correct result or come from another writer.",
+    "possibleProducingSoftware": [
+      "XlsxWriter (non-exclusive association)"
+    ],
+    "evidenceStrength": "Observation, not an attribution score",
+    "alternativeExplanations": [
+      "Manual formatting",
+      "Templates",
+      "Conversion or later saves",
+      "Different application versions"
+    ],
+    "falsePositiveConsiderations": "XlsxWriter documents default zero caches, but zero can also be a correct result or come from another writer.",
+    "applicabilityConditions": "Well-formed, unencrypted OOXML; component-specific inventory only.",
+    "supportingSources": [
+      "https://xlsxwriter.readthedocs.io/working_with_formulas.html"
+    ],
+    "validationStatus": "Documentation reviewed; synthetic regression validation required",
+    "lastVerified": "2026-12-02",
+    "ruleVersion": "1.0.0",
+    "correlationGroup": "spreadsheet-construction"
+  },
+  {
+    "id": "CHART-001",
+    "name": "Chart construction inventory",
+    "formats": [
+      "XLSX",
+      "PPTX",
+      "DOCX"
+    ],
+    "component": "Chart XML",
+    "classification": "Direct observation",
+    "detectionMethod": "Count chart types, colors, references, caches, extensions and style elements.",
+    "expectedMicrosoftBehavior": "No universal serializer baseline established; compare a controlled equivalent document.",
+    "alternativeBehavior": "Counts describe structure only. Compare equivalent chart types and versions; no producer attribution is implemented.",
+    "technicalExplanation": "Counts describe structure only. Compare equivalent chart types and versions; no producer attribution is implemented.",
+    "possibleProducingSoftware": [],
+    "evidenceStrength": "Observation, not an attribution score",
+    "alternativeExplanations": [
+      "Manual formatting",
+      "Templates",
+      "Conversion or later saves",
+      "Different application versions"
+    ],
+    "falsePositiveConsiderations": "Counts describe structure only. Compare equivalent chart types and versions; no producer attribution is implemented.",
+    "applicabilityConditions": "Well-formed, unencrypted OOXML; component-specific inventory only.",
+    "supportingSources": [
+      "https://lxml.de/tutorial.html"
+    ],
+    "validationStatus": "Documentation reviewed; synthetic regression validation required",
+    "lastVerified": "2026-12-02",
+    "ruleVersion": "1.0.0",
+    "correlationGroup": "spreadsheet-construction"
+  }
+]

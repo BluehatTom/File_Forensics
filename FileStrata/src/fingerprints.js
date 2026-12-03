@@ -1,0 +1,31 @@
+import database from '../knowledge/fingerprints.json' with {type:'json'};
+import {excerpt} from './evidence-utils.js';
+export {database};
+export function componentFamily(path){const prefix=path.split('/')[0];if(/\/theme\/[^/]+\.xml$/i.test(path))return prefix+'/theme';return path.replace(/\d+(?=\.xml$)/,'#');}
+const brief=r=>({sourceName:r.sourceName,path:r.path,sha256:r.sha256,sourceSha256:r.sourceSha256,sourceClass:r.sourceClass,producingLibrary:r.producingLibrary,testedVersion:r.testedVersion,provenance:r.provenance});
+export function fingerprintFindings(report,themeOnly=false){return report.entries.filter(e=>themeOnly?(/\/theme\/[^/]+\.xml$/i.test(e.path)||/\/(?:styles|fontTable)\.xml$/i.test(e.path)):/\/(?:theme\d*|styles|settings|fontTable|numbering|app)\.xml$|\/(?:slideMasters|slideLayouts|charts)\/[^/]+\.xml$/i.test(e.path)).map(e=>{
+const refs=database.references.filter(r=>componentFamily(r.path)===componentFamily(e.path));
+const matches=refs.filter(r=>r.sha256===e.sha256),self=matches.filter(r=>r.sourceSha256===report.sha256),other=matches.filter(r=>r.sourceSha256!==report.sha256);
+const native=refs.filter(r=>r.sourceClass?.startsWith('Native Microsoft'));
+const controls=native.map(r=>({...brief(r),status:r.sha256===e.sha256?'exact match':'different bytes',sameSource:r.sourceSha256===report.sha256}));
+const snippets=[];
+for(const r of native.filter(r=>r.sha256!==e.sha256&&r.xml&&e.previewText).slice(0,2)){let i=0;while(i<r.xml.length&&i<e.previewText.length&&r.xml[i]===e.previewText[i])i++;snippets.push(excerpt(e.previewText,i,Math.min(i+60,e.previewText.length),'Uploaded XML: first textual difference from '+r.sourceName+' / '+r.path+' (not necessarily meaningful)'));snippets.push(excerpt(r.xml,i,Math.min(i+60,r.xml.length),'Control XML: '+r.sourceName+' / '+r.path));}
+const named=other.map(r=>r.sourceName+' — '+r.path+' ['+r.sourceClass+']').join('; ');
+let explanation=other.length?'Exact whole-component match to '+named+'. This establishes shared component bytes, not a unique producer, author or AI workflow.':self.length?'Only a self-match to this same original file was found; that is not independent corroboration.':'No exact match to another supplied example in this component family. This does not exclude any producer or workflow.';
+explanation+=native.length?' Native Microsoft comparison: '+controls.map(r=>r.sourceName+' — '+r.path+': '+r.status+(r.sameSource?' (same source file)':'')).join('; ')+'. Different bytes can result from formatting, template or version changes.':' No native Microsoft reference for this component family is available.';
+if(other.some(r=>r.sourceClass?.startsWith('AI-'))&&native.length&&controls.every(r=>r.status==='different bytes'))explanation+=' It matches an AI-workflow example and differs from these specific native controls; this is worth examining, but the references do not establish an AI-exclusive theme or library.';
+return {ruleId:'COMPONENT-SHA256',ruleVersion:'2.0',path:e.path,sha256:e.sha256,classification:'Direct observation',summary:explanation,snippets,observed:{exactMatches:other.map(brief),selfMatches:self.map(brief),nativeComparisons:controls,matchedSourceClasses:[...new Set(other.map(r=>r.sourceClass))],method:database.method,hashScope:'Entire original uncompressed component; no single XML token proves the match'},rule:{name:themeOnly?'Theme, styles or font-table fingerprint comparison':'Component fingerprint comparison',technicalExplanation:explanation,alternativeExplanations:['Shared Office template','Copied theme or component','Libraries distributing the same template','Later editing or conversion'],correlationGroup:'shared-template-components',validationStatus:'Exact hash comparison; specificity limited to supplied controls',supportingSources:other.map(r=>r.sourceName)},recommendedInvestigation:'Compare equivalent components in more version-recorded native Office and LibreOffice controls. Related theme/style components may come from one shared template and are not independent votes.'};});}
+export function rationale(item){
+ if(item.ruleId==='CHART-COMPARE')return item.summary;
+ if(item.ruleId==='COMPONENT-SHA256')return item.rule.technicalExplanation;
+ if(item.ruleId==='XML-001')return item.observed?.quoteStyle==='single'?'Single-quoted declarations can support a serializer comparison, but are valid XML and not unique to Python or AI. Compare several components with controlled references.':'This records serializer conventions for comparison. No suspicious origin follows from this inventory alone.';
+ if(item.ruleId==='META-TIME')return 'Identical internal timestamps may reflect first-save or exporter initialization. Review alongside other evidence; they do not establish a reliable editing timeline.';
+ if(item.ruleId==='XLSX-002')return 'Zero formula caches are consistent with some programmatic writers, but may be correct results. Check recalculation behavior and independent producer evidence.';
+ if(item.ruleId==='XLSX-001'||item.ruleId==='CHART-001')return 'This structural inventory supports comparison with equivalent controls. Differences can reflect chart type, settings or ordinary editing; the inventory itself is not suspicious.';
+ if(/creator|lastModifiedBy|Application|Company|description/i.test(item.key||'')||item.ruleId==='META-IDENTIFIER')return 'A recorded author or producer value may reveal a library or template history. It is editable and may survive later saves, so it does not authenticate the author or final application.';
+ const kind=item.kind||'';
+ if(/Tracked change|Comment/.test(kind))return 'Retained review material can clarify drafting or collaboration. It may be legitimate instructor feedback; examine content and context before drawing an inference.';
+ if(/Hidden/.test(kind))return 'Content is marked hidden by a document setting. It merits inspection for relevance, but ordinary templates and layout choices can explain it.';
+ if(/External|Embedded/.test(kind))return 'The file references or contains another resource. Examine its relationship to the assignment; ordinary links and attachments are common.';
+ return 'This item provides context and traceability. No suspicious production method is established by this observation alone.';
+}

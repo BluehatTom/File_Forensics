@@ -1,0 +1,11 @@
+# Evidence report workflow
+
+Metadata, Findings and Production evidence rows each offer Add to report. The session draft retains source name, original SHA-256, part path, observation, rationale, alternative explanations, correlation group and editable investigator notes. Export JSON for structured review or HTML for reading/printing. Drafts are memory-only; export before closing. Reports are editable drafts, not signed forensic certificates.
+
+The metadata table includes core/app/custom property leaves and browser file identity. Author and lastModifiedBy appear when recorded, including prefix-free keys. Missing fields must not be inferred. Custom property names and attributes are retained. This is not a universal decoder for every metadata family.
+
+Import accepts any extension. DOCX/XLSX/PPTX and PDF retain specialized parsing. ZIP-based files expose package entries and XML. Standalone XML is exposed as text. Other formats receive basic filename, size, browser-reported modification time, SHA-256 and raw bytes only. EXIF, media tags, legacy binary Office and arbitrary proprietary metadata are not yet decoded. Browser modification time is separate from internal document dates.
+
+Single-quoted XML declarations trigger quote highlighting in the raw preview. Single quotes are valid XML and are not unique to Python, AI or any serializer. Other observations include recorded producer/author fields, identical recorded timestamps, namespace/declaration profiles, formula caches and chart construction inventories. Correlated signals must not be counted as independent votes. The 12 supplied examples are positive, user-labeled samples; they do not establish specificity without non-AI controls. See Sample-Validation.json for the inspected bytes and metadata.
+
+PDF export uses the local browser print dialog: choose Save as PDF. Both technical and plain-language layouts retain source hashes, notes and alternative explanations. Up to 20 documents can remain loaded. Remove current document and Unload all files release source workers but preserve the evidence draft; use Open integrity report to access it with no files loaded. Closing or refreshing still loses the memory-only draft; export first.

@@ -1,0 +1,19 @@
+{
+  "name": "filestrata",
+  "version": "1.8.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests.mjs forensics.test.mjs fingerprints.test.mjs report-print.test.mjs project.test.mjs deepmeta.test.mjs review.test.mjs",
+    "start": "node serve.mjs"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "jszip": "3.10.1",
+    "pdf-lib": "1.17.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
