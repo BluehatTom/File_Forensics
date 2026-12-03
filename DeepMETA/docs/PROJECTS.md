@@ -1,0 +1,5 @@
+# Local project save and restore
+
+Export project saves a versioned .miproj JSON file with case title/notes, selected evidence and rationales, document report snapshots and the fingerprint database snapshot. Include loaded original files optionally; embedded originals are SHA-256 verified on import. Import validates before replacing the workspace and asks before replacing existing work. Nothing is uploaded.
+
+With originals, documents are reanalyzed using the current application engine. Prior reports are retained as archived snapshots in project exports; current analysis is not presented as the old analysis. Without originals, evidence and notes restore, but raw parts require reloading the original files. Removed document originals cannot be included later; their selected evidence still saves. Limits: 20 documents, 80 MB total originals, 150 MB project, 10,000 evidence items. Projects are editable and unsigned; hashes verify embedded bytes against recorded hashes, not authenticity or chain of custody. No autosave: export before closing.

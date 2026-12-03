@@ -1,0 +1,272 @@
+{
+  "ruleId": "CHART-COMPARE",
+  "ruleVersion": "1.0",
+  "path": "pasted-chart.xml",
+  "sha256": "982bccd582935f5cedbc2e05739ea120c5537c62ad14a6c5541a6354042f7483",
+  "classification": "Direct observation",
+  "observed": {
+    "profile": {
+      "types": [
+        "pieChart"
+      ],
+      "declaration": "<?xml version='1.0' encoding='UTF-8'?>",
+      "quoteStyle": "single",
+      "standalone": "omitted",
+      "namespaceDeclarations": 9,
+      "localNamespaceDeclarations": 8,
+      "microsoftNamespaces": [],
+      "rgbColors": 5,
+      "themeColors": 0,
+      "styles": 0,
+      "series": 1,
+      "references": 2,
+      "caches": 2,
+      "textProperties": 0,
+      "printSettings": 0,
+      "literalSeriesNames": 1
+    },
+    "comparisons": [],
+    "contextualComparisons": [
+      {
+        "sourceName": "Native Excel.xlsx",
+        "path": "xl/charts/chart1.xml",
+        "types": [
+          "barChart"
+        ],
+        "caveat": "Different chart type: exploratory comparison only; not an equivalent native baseline",
+        "differences": [
+          {
+            "characteristic": "types",
+            "uploaded": [
+              "pieChart"
+            ],
+            "reference": [
+              "barChart"
+            ]
+          },
+          {
+            "characteristic": "quoteStyle",
+            "uploaded": "single",
+            "reference": "double"
+          },
+          {
+            "characteristic": "standalone",
+            "uploaded": "omitted",
+            "reference": "yes"
+          },
+          {
+            "characteristic": "localNamespaceDeclarations",
+            "uploaded": 8,
+            "reference": 5
+          },
+          {
+            "characteristic": "microsoftNamespaces",
+            "uploaded": [],
+            "reference": [
+              "http://schemas.microsoft.com/office/drawing/2007/8/2/chart",
+              "http://schemas.microsoft.com/office/drawing/2014/chart",
+              "http://schemas.microsoft.com/office/drawing/2015/06/chart",
+              "http://schemas.microsoft.com/office/drawing/2017/03/chart"
+            ]
+          },
+          {
+            "characteristic": "rgbColors",
+            "uploaded": 5,
+            "reference": 0
+          },
+          {
+            "characteristic": "themeColors",
+            "uploaded": 0,
+            "reference": 10
+          },
+          {
+            "characteristic": "styles",
+            "uploaded": 0,
+            "reference": 2
+          },
+          {
+            "characteristic": "series",
+            "uploaded": 1,
+            "reference": 2
+          },
+          {
+            "characteristic": "textProperties",
+            "uploaded": 0,
+            "reference": 5
+          },
+          {
+            "characteristic": "printSettings",
+            "uploaded": 0,
+            "reference": 1
+          },
+          {
+            "characteristic": "literalSeriesNames",
+            "uploaded": 1,
+            "reference": 0
+          }
+        ]
+      }
+    ],
+    "excludedDifferentType": [
+      {
+        "sourceName": "Native Excel.xlsx",
+        "path": "xl/charts/chart1.xml",
+        "types": [
+          "barChart"
+        ]
+      }
+    ],
+    "scope": "Supplied controls only; no universal Microsoft baseline"
+  },
+  "summary": "No same-chart-type native Microsoft chart reference is available. The chart inventory cannot establish a deviation from native Excel. Add a controlled chart of the same type before making that comparison.",
+  "snippets": [
+    {
+      "label": "Original chart declaration",
+      "text": "<?xml version='1.0' encoding='UTF-8'?>\n<c:chartSpace xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\"><c:lang val=\"en-US\"/><c:roundedCorners val=\"0\"/><c:chart><c:title><c:tx><c:rich>",
+      "characterOffset": 0,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 0,
+          "end": 38
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "label": "Namespace declaration placement (compare equivalent charts)",
+      "text": "<?xml version='1.0' encoding='UTF-8'?>\n<c:chartSpace xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\"><c:lang val=\"en-US\"/><c:roundedCorners val=\"0\"/><c:chart><c:title><c:tx><c:rich><a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"/><a:l",
+      "characterOffset": 0,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 53,
+          "end": 117
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "label": "Namespace declaration placement (compare equivalent charts)",
+      "text": "06/chart\"><c:lang val=\"en-US\"/><c:roundedCorners val=\"0\"/><c:chart><c:title><c:tx><c:rich><a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"/><a:lstStyle xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"/><a:p xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:r><a:t>Pe",
+      "characterOffset": 108,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 100,
+          "end": 163
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "label": "Namespace declaration placement (compare equivalent charts)",
+      "text": "c:tx><c:rich><a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"/><a:lstStyle xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"/><a:p xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:r><a:t>Percent of Total by Division</a:t></a:r></a:p></c:rich></c:tx><c:overlay val=\"0",
+      "characterOffset": 185,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 100,
+          "end": 163
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "label": "Literal series name rather than a worksheet string reference",
+      "text": "c:tx><c:overlay val=\"0\"/></c:title><c:plotArea><c:pieChart><c:ser><c:idx val=\"0\"/><c:order val=\"0\"/><c:tx><c:v>Percent of total</c:v></c:tx><c:dPt><c:idx val=\"0\"/><c:spPr><a:solidFill xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:srgbClr val=\"336B87\"/></a:solidFill></c:spPr></c:",
+      "characterOffset": 486,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 100,
+          "end": 140
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "label": "Chart feature present in uploaded XML; absent features cannot be highlighted",
+      "text": "c:idx val=\"0\"/><c:spPr><a:solidFill xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:srgbClr val=\"336B87\"/></a:solidFill></c:spPr></c:dPt><c:dPt><c:idx val=\"1\"/><c:spPr><a:solidFill xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:srgbClr val=\"42A69",
+      "characterOffset": 634,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 100,
+          "end": 125
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "label": "Chart feature present in uploaded XML; absent features cannot be highlighted",
+      "text": "c:idx val=\"1\"/><c:spPr><a:solidFill xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:srgbClr val=\"42A698\"/></a:solidFill></c:spPr></c:dPt><c:dPt><c:idx val=\"2\"/><c:spPr><a:solidFill xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:srgbClr val=\"E8A34",
+      "characterOffset": 798,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 100,
+          "end": 125
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "label": "Chart feature present in uploaded XML; absent features cannot be highlighted",
+      "text": "c:idx val=\"2\"/><c:spPr><a:solidFill xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:srgbClr val=\"E8A346\"/></a:solidFill></c:spPr></c:dPt><c:dPt><c:idx val=\"3\"/><c:spPr><a:solidFill xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:srgbClr val=\"88629",
+      "characterOffset": 962,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 100,
+          "end": 125
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "label": "Chart feature present in uploaded XML; absent features cannot be highlighted",
+      "text": "c:idx val=\"3\"/><c:spPr><a:solidFill xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:srgbClr val=\"886299\"/></a:solidFill></c:spPr></c:dPt><c:cat><c:strRef><c:f>'Functions, Formulas, Chart'!$A$20:$A$23</c:f><c:strCache><c:ptCount val=\"4\"/><c:pt idx=\"0\"><c:v>North</c:v",
+      "characterOffset": 1126,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 100,
+          "end": 125
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "label": "Chart feature present in uploaded XML; absent features cannot be highlighted",
+      "text": "nxmlformats.org/drawingml/2006/main\"><a:srgbClr val=\"886299\"/></a:solidFill></c:spPr></c:dPt><c:cat><c:strRef><c:f>'Functions, Formulas, Chart'!$A$20:$A$23</c:f><c:strCache><c:ptCount val=\"4\"/><c:pt idx=\"0\"><c:v>North</c:v></c:pt><c:pt idx=\"1\"><c:v>South </c:v></c:pt><c",
+      "characterOffset": 1189,
+      "offsetUnit": "UTF-16 character index in decoded original XML, not a byte offset",
+      "ranges": [
+        {
+          "start": 100,
+          "end": 110
+        }
+      ],
+      "truncated": true
+    }
+  ],
+  "rule": {
+    "name": "Chart serializer and construction comparison",
+    "technicalExplanation": "No same-chart-type native Microsoft chart reference is available. The chart inventory cannot establish a deviation from native Excel. Add a controlled chart of the same type before making that comparison.",
+    "alternativeExplanations": [
+      "Different Office version or compatibility mode",
+      "Manual chart formatting",
+      "Different data or chart options",
+      "Resaving through another editor"
+    ],
+    "correlationGroup": "chart-serialization-and-construction",
+    "supportingSources": [
+      "https://lxml.de/tutorial.html#serialisation",
+      "https://learn.microsoft.com/en-us/office/open-xml/spreadsheet/structure-of-a-spreadsheetml-document"
+    ],
+    "validationStatus": "Measured supplied controls; no producer attribution"
+  },
+  "recommendedInvestigation": "Use equivalent chart types, data, versions and formatting settings. Consider several independent features and negative controls, not quotation style alone.",
+  "provenance": "XML transcribed from user chat, Markdown escapes removed; not extracted from the original suspect workbook. Text hash is not an original component fingerprint."
+}
